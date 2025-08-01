@@ -1,0 +1,39 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+
+# Archivos de configuración personal
+config.json
+settings.json
+
+# Archivos de datos sensibles
+*.bak
+backup/
+datos_reales/
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-*
+
+# Node (si se usa en el futuro)
+node_modules/
+package-lock.json
+
+# Python (si se usa en el futuro)
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+
+# Archivos de prueba personal
+test_*
+prueba_*
+*_test.*
+*_prueba.*

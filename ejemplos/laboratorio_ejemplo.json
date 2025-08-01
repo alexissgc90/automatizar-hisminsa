@@ -1,0 +1,60 @@
+{
+  "fecha_exportacion": "2025-08-01T10:00:00.000Z",
+  "dia_his": "01",
+  "fecha_atencion": "2025-08-01",
+  "total_pacientes": 2,
+  "pacientes": [
+    {
+      "dni": "87654321",
+      "nombre": "MARIA LOPEZ SANCHEZ",
+      "edad": "62",
+      "sexo": "F",
+      "diagnosticos": [
+        {
+          "codigo": "82270",
+          "descripcion": "Examen de heces",
+          "tipo": "D",
+          "lab": null
+        },
+        {
+          "codigo": "82270",
+          "descripcion": "Examen de heces",
+          "tipo": "D",
+          "lab": "N"
+        },
+        {
+          "codigo": "99402.08",
+          "descripcion": "Consulta preventiva",
+          "tipo": "D",
+          "lab": "1"
+        }
+      ]
+    },
+    {
+      "dni": "11223344",
+      "nombre": "CARLOS MENDOZA RUIZ",
+      "edad": "55",
+      "sexo": "M",
+      "diagnosticos": [
+        {
+          "codigo": "84152",
+          "descripcion": "Triglicéridos",
+          "tipo": "D",
+          "lab": null
+        },
+        {
+          "codigo": "84152",
+          "descripcion": "Triglicéridos",
+          "tipo": "D",
+          "lab": "N"
+        },
+        {
+          "codigo": "99402.08",
+          "descripcion": "Consulta preventiva",
+          "tipo": "D",
+          "lab": "1"
+        }
+      ]
+    }
+  ]
+}

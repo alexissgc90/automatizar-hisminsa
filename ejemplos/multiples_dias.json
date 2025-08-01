@@ -1,0 +1,98 @@
+{
+  "fecha_exportacion": "2025-08-01T10:00:00.000Z",
+  "total_fechas": 3,
+  "dias_atencion": [
+    {
+      "dia_his": "01",
+      "fecha_atencion": "2025-08-01",
+      "total_pacientes": 2,
+      "pacientes": [
+        {
+          "dni": "27412783",
+          "nombre": "VERBELINA AYALA SIGUEÑAS",
+          "edad": "82",
+          "diagnosticos": [
+            {
+              "codigo": "I10X",
+              "descripcion": "Hipertension Esencial (Primaria)",
+              "tipo": "D",
+              "lab": "1"
+            },
+            {
+              "codigo": "M542",
+              "descripcion": "Cervicalgia",
+              "tipo": "D"
+            }
+          ]
+        },
+        {
+          "dni": "16454872",
+          "nombre": "JULIO GUEVARA BARRETO",
+          "edad": "77",
+          "diagnosticos": [
+            {
+              "codigo": "M545",
+              "descripcion": "Lumbago No Especificado",
+              "tipo": "D",
+              "lab": "dnt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dia_his": "02",
+      "fecha_atencion": "2025-08-02",
+      "total_pacientes": 1,
+      "pacientes": [
+        {
+          "dni": "98765432",
+          "nombre": "ANA MARTINEZ FLORES",
+          "edad": "45",
+          "diagnosticos": [
+            {
+              "codigo": "K297",
+              "descripcion": "Gastritis, No Especificada",
+              "tipo": "D"
+            },
+            {
+              "codigo": "E119",
+              "descripcion": "Diabetes Mellitus Tipo 2",
+              "tipo": "D",
+              "lab": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dia_his": "03",
+      "fecha_atencion": "2025-08-03",
+      "total_pacientes": 1,
+      "pacientes": [
+        {
+          "dni": "55667788",
+          "nombre": "PEDRO GARCIA TORRES",
+          "edad": "38",
+          "diagnosticos": [
+            {
+              "codigo": "J00X",
+              "descripcion": "Rinofaringitis Aguda",
+              "tipo": "D"
+            },
+            {
+              "codigo": "R05X",
+              "descripcion": "Tos",
+              "tipo": "D"
+            },
+            {
+              "codigo": "R509",
+              "descripcion": "Fiebre No Especificada",
+              "tipo": "D"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
